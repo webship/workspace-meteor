@@ -1,0 +1,14 @@
+{
+  "--install --add-users` from a sites folder (dev, test, sandboxes, demos):": "--install --add-users` من مجلد مواقع (dev وtest وsandboxes وdemos):",
+  "` its npm, `--build` builds and serves the app again, `--restart` starts it again, `--logs` shows its log,": "` يشغّل npm الخاص بها، و`--build` يبني التطبيق ويقدّمه من جديد، و`--restart` يشغّله من جديد، و`--logs` يعرض سجله،",
+  "` runs the framework's tool in the app folder of the web container,": "` يشغّل أداة إطار العمل في مجلد التطبيق داخل حاوية الويب،",
+  "` says what the app is; `--meteor": "` يعرض ما هو التطبيق؛ `--meteor",
+  "` sets up webship-js with the Meteor step pack; `--run` runs the suite.": "` يُعدّ webship-js مع حزمة خطوات Meteor؛ و`--run` يشغّل مجموعة الاختبارات.",
+  "`--npm": "`--npm",
+  "`bash cmd-meteor-project.sh": "`bash cmd-meteor-project.sh",
+  "`bash cmd-tools-meteor-cli.sh": "`bash cmd-tools-meteor-cli.sh",
+  "`bash cmd-tools-testing.sh": "`bash cmd-tools-testing.sh",
+  "makes the skeleton with the framework's own templates in a DDEV project of type generic (the web container capped at 2 GB) at https://": "تنشئ الهيكل بقوالب إطار العمل نفسه في مشروع DDEV من النوع generic (حاوية الويب محدودة بـ 2 GB) على https://",
+  "Meteor": "Meteor",
+  "A builder for apps of the full-stack JavaScript framework Meteor (its skeleton, the test app and the default accounts), and the framework's tool": "منشئ لتطبيقات إطار عمل JavaScript المتكامل Meteor (هيكله وتطبيق الاختبار والحسابات الافتراضية)، وأداة إطار العمل"
+}
